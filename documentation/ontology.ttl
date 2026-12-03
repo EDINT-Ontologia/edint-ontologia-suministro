@@ -177,14 +177,6 @@ _:genid16 rdfs:label "OGC Simple Features"@en ,
 <http://qudt.org/schema/qudt/informativeReference> rdf:type owl:AnnotationProperty .
 
 
-###  http://schema.org/domainIncludes
-<http://schema.org/domainIncludes> rdf:type owl:AnnotationProperty .
-
-
-###  http://schema.org/rangeIncludes
-<http://schema.org/rangeIncludes> rdf:type owl:AnnotationProperty .
-
-
 ###  http://www.w3.org/2002/07/owl#versionIRI
 owl:versionIRI rdf:type owl:AnnotationProperty .
 
@@ -337,16 +329,6 @@ Systems of units may distinguish between base and derived units.
 
 ###  http://qudt.org/schema/qudt/unitFor
 <http://qudt.org/schema/qudt/unitFor> rdf:type owl:ObjectProperty .
-
-
-###  http://schema.org/manufacturer
-<http://schema.org/manufacturer> rdf:type owl:ObjectProperty ;
-                                 rdfs:range <https://schema.org/Organization> ;
-                                 rdfs:comment "El fabricante del producto."@es ,
-                                              "The manufacturer of the product."@en ;
-                                 rdfs:isDefinedBy <http://schema.org/> ;
-                                 rdfs:label "fabricante"@es ,
-                                            "manufacturer"@en .
 
 
 ###  http://www.opengis.net/ont/geosparql#hasGeometry
@@ -559,6 +541,16 @@ Systems of units may distinguish between base and derived units.
                              "Type of utility associated to a utility supply point. It can be for example eectricity, water, gas, etc."@en ;
                 rdfs:label "has utility type"@en ,
                            "tiene tipo  suministro"@es .
+
+
+###  https://schema.org/manufacturer
+<https://schema.org/manufacturer> rdf:type owl:ObjectProperty ;
+                                  rdfs:range <https://schema.org/Organization> ;
+                                  rdfs:comment "El fabricante del producto."@es ,
+                                               "The manufacturer of the product."@en ;
+                                  rdfs:isDefinedBy <https://schema.org/> ;
+                                  rdfs:label "fabricante"@es ,
+                                             "manufacturer"@en .
 
 
 #################################################################

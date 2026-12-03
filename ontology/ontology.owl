@@ -232,15 +232,15 @@
     
 
 
-    <!-- http://schema.org/domainIncludes -->
+    <!-- https://schema.org/domainIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/domainIncludes"/>
     
 
 
-    <!-- http://schema.org/rangeIncludes -->
+    <!-- https://schema.org/rangeIncludes -->
 
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
+    <owl:AnnotationProperty rdf:about="https://schema.org/rangeIncludes"/>
     
 
 
@@ -386,13 +386,13 @@ Systems of units may distinguish between base and derived units.
     
 
 
-    <!-- http://schema.org/manufacturer -->
+    <!-- https://schema.org/manufacturer -->
 
-    <owl:ObjectProperty rdf:about="http://schema.org/manufacturer">
+    <owl:ObjectProperty rdf:about="https://schema.org/manufacturer">
         <rdfs:range rdf:resource="https://schema.org/Organization"/>
         <rdfs:comment xml:lang="es">El fabricante del producto.</rdfs:comment>
         <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org/"/>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
         <rdfs:label xml:lang="es">fabricante</rdfs:label>
         <rdfs:label xml:lang="en">manufacturer</rdfs:label>
     </owl:ObjectProperty>

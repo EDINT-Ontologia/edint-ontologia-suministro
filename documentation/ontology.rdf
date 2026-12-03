@@ -14,8 +14,7 @@
      xmlns:vann="http://purl.org/vocab/vann/"
      xmlns:terms="http://purl.org/dc/terms/"
      xmlns:vocab="https://w3id.org/widoco/vocab#"
-     xmlns:schema="https://schema.org/"
-     xmlns:schema1="http://schema.org/">
+     xmlns:schema="https://schema.org/">
     <owl:Ontology rdf:about="https://edint.es/def/suministro">
         <owl:versionIRI rdf:resource="https://edint.es/def/suministro/0.2.1"/>
         <terms:abstract xml:lang="es">El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de todos los conceptos relacionados con los servicios suministrados a los elementos de la infraestructura de un municipio y la medición de su consumo. Su alcance es el de suministros como electricidad, gas, agua, entre otros, que son parte de las funciones habituales de las entidades locales.</terms:abstract>
@@ -259,20 +258,6 @@
 
 
     <owl:AnnotationProperty rdf:about="http://qudt.org/schema/qudt/informativeReference"/>
-    
-
-
-    <!-- http://schema.org/domainIncludes -->
-
-
-    <owl:AnnotationProperty rdf:about="http://schema.org/domainIncludes"/>
-    
-
-
-    <!-- http://schema.org/rangeIncludes -->
-
-
-    <owl:AnnotationProperty rdf:about="http://schema.org/rangeIncludes"/>
     
 
 
@@ -538,20 +523,6 @@ Systems of units may distinguish between base and derived units.
 
 
     <owl:ObjectProperty rdf:about="http://qudt.org/schema/qudt/unitFor"/>
-    
-
-
-    <!-- http://schema.org/manufacturer -->
-
-
-    <owl:ObjectProperty rdf:about="http://schema.org/manufacturer">
-        <rdfs:range rdf:resource="https://schema.org/Organization"/>
-        <rdfs:comment xml:lang="es">El fabricante del producto.</rdfs:comment>
-        <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
-        <rdfs:isDefinedBy rdf:resource="http://schema.org/"/>
-        <rdfs:label xml:lang="es">fabricante</rdfs:label>
-        <rdfs:label xml:lang="en">manufacturer</rdfs:label>
-    </owl:ObjectProperty>
     
 
 
@@ -842,6 +813,20 @@ Systems of units may distinguish between base and derived units.
         <rdfs:comment xml:lang="en">Type of utility associated to a utility supply point. It can be for example eectricity, water, gas, etc.</rdfs:comment>
         <rdfs:label xml:lang="en">has utility type</rdfs:label>
         <rdfs:label xml:lang="es">tiene tipo  suministro</rdfs:label>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- https://schema.org/manufacturer -->
+
+
+    <owl:ObjectProperty rdf:about="https://schema.org/manufacturer">
+        <rdfs:range rdf:resource="https://schema.org/Organization"/>
+        <rdfs:comment xml:lang="es">El fabricante del producto.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The manufacturer of the product.</rdfs:comment>
+        <rdfs:isDefinedBy rdf:resource="https://schema.org/"/>
+        <rdfs:label xml:lang="es">fabricante</rdfs:label>
+        <rdfs:label xml:lang="en">manufacturer</rdfs:label>
     </owl:ObjectProperty>
     
 
