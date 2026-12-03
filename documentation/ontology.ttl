@@ -7,11 +7,11 @@
 @base <https://edint.es/def/suministro#> .
 
 <https://edint.es/def/suministro> rdf:type owl:Ontology ;
-                                   owl:versionIRI <https://edint.es/def/suministro/0.2.1> ;
+                                   owl:versionIRI <https://edint.es/def/suministro/0.2.2> ;
                                    <http://purl.org/dc/terms/abstract> "El propósito de esta ontología es el de proporcionar un vocabulario común para la representación de todos los conceptos relacionados con los servicios suministrados a los elementos de la infraestructura de un municipio y la medición de su consumo. Su alcance es el de suministros como electricidad, gas, agua, entre otros, que son parte de las funciones habituales de las entidades locales."@es ,
                                                                        "The purpose of this ontology is to provide a common vocabulary for representing all concepts related to the utilities supplied to the elements of a municipality's infrastructure and the measurement of their consumption. Its scope includes supplies such as electricity, gas, and water, among others, which are part of the routine functions of local authorities."@en ;
-                                   <http://purl.org/dc/terms/bibliographicCitation> "EDINT Utilities Ontology. EDINT. Revision: v0.2.1."@en ,
-                                                                                    "Ontología EDINT de Suministros. EDINT. Revisión: v0.2.1."@es ;
+                                   <http://purl.org/dc/terms/bibliographicCitation> "EDINT Utilities Ontology. EDINT. Revision: v0.2.2."@en ,
+                                                                                    "Ontología EDINT de Suministros. EDINT. Revisión: v0.2.2."@es ;
                                    <http://purl.org/dc/terms/created> "2026-03-23"^^xsd:date ;
                                    <http://purl.org/dc/terms/creator> _:genid1 ,
                                                                       _:genid2 ,
@@ -20,9 +20,9 @@
                                                                       _:genid5 ;
                                    <http://purl.org/dc/terms/description> "La ontología de suministros describe todos los conceptos relacionados con los servicios suministrados a los elementos de la infraestructura de un municipio y la medición de su consumo. Su alcance es el de suministros como electricidad, gas, agua, entre otros."@es ,
                                                                           "The Utilities ontology describes all concepts related to the utilities provided to a municipality's infrastructure elements and the measurement of their consumption. Its scope covers utilities such as electricity, gas, water, and others."@en ;
-                                   <http://purl.org/dc/terms/issued> "2026-09-17"^^xsd:date ;
+                                   <http://purl.org/dc/terms/issued> "2026-12-03"^^xsd:date ;
                                    <http://purl.org/dc/terms/license> <https://creativecommons.org/licenses/by-sa/4.0/> ;
-                                   <http://purl.org/dc/terms/modified> "2026-09-17"^^xsd:date ;
+                                   <http://purl.org/dc/terms/modified> "2026-12-03"^^xsd:date ;
                                    <http://purl.org/dc/terms/publisher> _:genid6 ;
                                    <http://purl.org/dc/terms/title> "EDINT Utilities Ontology"@en ,
                                                                     "Ontología EDINT de Suministros"@es ;
@@ -30,8 +30,8 @@
                                    <http://purl.org/vocab/vann/preferredNamespaceUri> "https://edint.es/def/suministro#" ;
                                    rdfs:label "Suministros"@es ,
                                               "Utilities"@en ;
-                                   owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-suministro/releases/tag/v0.2.0> ;
-                                   owl:versionInfo "0.2.1" ;
+                                   owl:priorVersion <https://github.com/EDINT-Ontologia/edint-ontologia-suministro/releases/tag/v0.2.1> ;
+                                   owl:versionInfo "0.2.2" ;
                                    <https://schema.org/codeRepository> <https://github.com/EDINT-Ontologia/edint-ontologia-suministro> ;
                                    <https://schema.org/creativeWorkStatus> "Ontology Specification"@en ;
                                    <https://schema.org/funding> "Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)" ;
